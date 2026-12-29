@@ -436,7 +436,7 @@
                 {
                     icon: "🔎",
                     title: "Custom Searches",
-                    description: "Self-hosted TMDB Explorer for browsing movies and TV, running on fd and mmm. Tailscale links work anywhere on the tailnet; LAN IP links work on the home network.",
+                    description: "Self-hosted TMDB Explorer for browsing movies and TV, running on fd and mmm, and a search of past Claude sessions on fd. Tailscale links work anywhere on the tailnet; LAN IP links work on the home network.",
                     buttons: [
                         {
                             text: "TMDB Explorer (TS/fd)",
@@ -457,6 +457,11 @@
                             text: "TMDB Explorer (direct Local LAN IP/mmm)",
                             url: "http://192.168.178.197:5035",
                             style: "tertiary"
+                        },
+                        {
+                            text: "Claude Sessions (TS/fd)",
+                            url: "http://fd.ldmathes.cc:5048",
+                            style: "primary"
                         }
                     ]
                 },
